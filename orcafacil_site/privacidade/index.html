@@ -296,7 +296,7 @@
         Esta Política de Privacidade explica como o aplicativo OrçaFácil,
         desenvolvido pela Precabura Labs, trata dados e informações durante sua utilização.
       </p>
-      <span class="updated">Última atualização: 16 de novembro de 2026</span>
+      <span class="updated">Última atualização: 27 de novembro de 2026</span>
     </div>
   </section>
 
@@ -304,8 +304,8 @@
     <div class="notice">
       <strong>Privacidade no OrçaFácil:</strong> os principais dados de clientes,
       orçamentos, catálogo e configurações comerciais são mantidos localmente no
-      dispositivo, salvo quando o próprio usuário executa uma ação de compartilhamento,
-      exportação ou backup.
+      dispositivo. Cópias podem sair do dispositivo por compartilhamento, exportação ou
+      backup manual, ou pelo backup automático previamente habilitado pelo usuário.
     </div>
 
     <article>
@@ -340,8 +340,8 @@
           <p>
             <strong>Armazenamento local:</strong> os dados de clientes, orçamentos,
             catálogo e configurações comerciais cadastrados no OrçaFácil são mantidos
-            localmente no dispositivo, salvo quando o próprio usuário executa uma ação
-            de compartilhamento, exportação ou backup.
+            localmente no dispositivo. Cópias podem ser compartilhadas, exportadas ou enviadas
+            por backup manual ou automático autorizado pelo usuário.
           </p>
         </div>
       </section>
@@ -417,6 +417,27 @@
           silenciosamente um backup criptografado existente quando as chaves correspondentes
           não estão disponíveis no aparelho; nesses casos, o fluxo de recuperação deve ser
           utilizado primeiro.
+        </p>
+        <p>
+          Para acessar o Google Drive, o OrçaFácil solicita a permissão
+          <code>https://www.googleapis.com/auth/drive.appdata</code>. Esse escopo permite
+          consultar, criar, atualizar e recuperar arquivos próprios do aplicativo na área
+          <code>appDataFolder</code> da conta Google autorizada. Não concede acesso geral
+          aos arquivos pessoais do Drive, ao Gmail ou a outros serviços da conta.
+        </p>
+        <p>
+          Quando o usuário habilita o backup automático, o aplicativo pode utilizar a autorização
+          concedida para enviar cópias criptografadas em segundo plano, após alterações nos
+          dados e em verificações periódicas de segurança. Não é necessária uma nova ação
+          manual a cada envio. A execução depende da conectividade, das permissões do Google,
+          da disponibilidade do recurso PRO e das condições do sistema Android. Se a autorização
+          deixar de ser válida, poderá ser necessário reconectar a conta.
+        </p>
+        <p>
+          O usuário pode desativar o backup automático nas configurações do aplicativo e revogar
+          a autorização de acesso nas <a href="https://myaccount.google.com/connections">conexões
+          da Conta Google</a>. A revogação impede novos acessos autorizados, mas não deve ser
+          confundida com a exclusão das cópias já armazenadas.
         </p>
       </section>
 
@@ -530,6 +551,23 @@
           enviar uma mensagem pelo canal de suporte. O diagnóstico técnico opcional somente
           é transmitido quando houver escolha expressa e consentimento específico do usuário.
         </p>
+        <p>
+          Os dados obtidos por meio da autorização Google para backup, incluindo o e-mail da conta
+          vinculada, as informações de autorização e os arquivos e metadados acessados na área
+          do aplicativo no Drive, são utilizados exclusivamente para viabilizar a integração,
+          a autenticação, o backup, a sincronização, a recuperação e a segurança desse recurso.
+          Não são vendidos, utilizados para publicidade personalizada, criação de perfis
+          publicitários ou compartilhados com anunciantes. O tratamento de dados pelo SDK de
+          publicidade do plano gratuito, descrito na seção 5, é distinto dessa integração.
+        </p>
+        <p>
+          O uso e a transferência de informações recebidas das APIs do Google pelo OrçaFácil
+          observam a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política
+          de Dados do Usuário dos Serviços de API do Google</a>, inclusive os requisitos de
+          Uso Limitado. Eventuais transferências de dados dessas APIs devem se limitar às
+          finalidades permitidas pela política, como a prestação do recurso solicitado,
+          segurança ou cumprimento de obrigação legal, conforme aplicável.
+        </p>
       </section>
 
       <section id="seguranca">
@@ -582,6 +620,22 @@
           Dados tratados por serviços de terceiros seguem também os períodos de retenção e os
           mecanismos de exclusão definidos pelos respectivos fornecedores.
         </p>
+        <p>
+          As cópias em nuvem ficam na área específica do OrçaFácil na conta Google vinculada.
+          Elas podem permanecer armazenadas enquanto o usuário não as excluir, observadas
+          as regras do Google Drive. O usuário pode excluir os dados ocultos do aplicativo
+          pelas configurações do Google Drive, em Gerenciar aplicativos, quando essa opção
+          estiver disponível. A exclusão pode impedir a recuperação dos orçamentos e demais
+          informações contidas no backup; recomenda-se conservar uma cópia segura antes
+          de realizá-la.
+        </p>
+        <p>
+          Desativar o backup automático, desconectar a conta ou desinstalar o aplicativo não
+          deve ser interpretado como confirmação de exclusão de todas as cópias em nuvem.
+          Para solicitar auxílio na exclusão ou exercer direitos relativos aos dados sob
+          responsabilidade da Precabura Labs, o usuário pode utilizar o e-mail de contato
+          da seção 15.
+        </p>
       </section>
 
       <section id="lgpd">
@@ -619,6 +673,11 @@
           monetização, backup, compras e suporte do OrçaFácil estão serviços do Google,
           incluindo Google Play, Google Drive e Google Mobile Ads, além de serviços de
           infraestrutura e comunicação utilizados pela Precabura Labs, como Cloudflare e Resend.
+        </p>
+        <p>
+          Para conhecer as práticas do fornecedor relativas à Conta Google e ao armazenamento
+          no Drive, consulte também a <a href="https://policies.google.com/privacy?hl=pt-BR">Política
+          de Privacidade do Google</a>.
         </p>
       </section>
 
@@ -664,3 +723,4 @@
 </html>
 
 <!-- Build 4 — Política de Privacidade atualizada em 16/11/2026 para incluir referência oficial sobre como o Google utiliza dados em apps parceiros, mantendo as informações sobre criptografia própria dos backups, código de recuperação, senha de backup manual, backup em nuvem, suporte HTTPS e diagnóstico técnico opcional. -->
+<!-- Versão disponibilizada em 27/11/2026 às 10:57 (Fortaleza). -->
