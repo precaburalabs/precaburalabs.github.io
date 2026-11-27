@@ -5,291 +5,89 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Termos de Uso do aplicativo OrçaFácil, desenvolvido pela Precabura Labs.">
-  <meta name="theme-color" content="#246BFD">
+  <meta name="theme-color" content="#0B3639">
   <title>Termos de Uso | OrçaFácil</title>
 
   <style>
-    :root {
-      --azul: #246BFD;
-      --azul-escuro: #1854CF;
-      --azul-claro: #EAF1FF;
-      --obsidiana: #0F1417;
-      --titulo: #172033;
-      --texto: #273044;
-      --texto-suave: #647086;
-      --branco: #FFFFFF;
-      --borda: #E5EAF2;
-      --fundo: #F6F8FC;
-    }
+    :root { --paper:#f7f6f2; --ink:#202728; --heading:#0b3639; --link:#155e63; --accent:#e1b45f; --gold:#f3d79d; --focus:#c47a3a; --accent-text:#f3d79d; --hero-muted:#e0e9e8; --date-text:#f3d79d; --date-border:rgba(225,180,95,.45); --date-bg:rgba(225,180,95,.08); --notice:#efeee9; --line:#e2e5df; --shadow:rgba(2,29,31,.09); --ring:rgba(255,255,255,.10); --ring-soft:rgba(255,255,255,.025); --footer:#06282b; --font:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --logo-width:188px; --footer-logo-width:178px; }
+    .topbar { background:#06292c; color:#fff; }
+    .hero { color:#fff; background: radial-gradient(circle at 78% 15%,rgba(37,202,216,.30),transparent 34%),radial-gradient(circle at 20% 8%,rgba(225,180,95,.17),transparent 28%),linear-gradient(135deg,#06292c 0%,#0b3639 42%,#0e4d52 100%); border-bottom:2px solid #e1b45f; }
+    .footer-logo { filter:brightness(0) invert(1); }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: var(--fundo);
-      color: var(--texto);
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-        Helvetica, Arial, sans-serif;
-      line-height: 1.7;
-    }
-
-    a {
-      color: var(--azul-escuro);
-      text-decoration-thickness: 1px;
-      text-underline-offset: 3px;
-    }
-
-    a:hover {
-      color: var(--azul);
-    }
-
-    .topbar {
-      background: var(--titulo);
-      color: var(--branco);
-      border-bottom: 3px solid var(--azul);
-    }
-
-    .topbar-inner {
-      width: min(1080px, calc(100% - 40px));
-      margin: 0 auto;
-      padding: 22px 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 13px;
-      color: var(--branco);
-      text-decoration: none;
-      font-weight: 800;
-      letter-spacing: 0.2px;
-    }
-
-    .brand-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      background: var(--azul);
-      color: var(--branco);
-      font-size: 17px;
-      font-weight: 900;
-      letter-spacing: -0.6px;
-    }
-
-    .back-link {
-      color: #E8ECF5;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .back-link:hover {
-      color: var(--branco);
-    }
-
-    .hero {
-      background:
-        radial-gradient(circle at 82% 14%, rgba(36, 107, 253, 0.30), transparent 30%),
-        linear-gradient(135deg, #172033 0%, #0F1417 78%);
-      color: var(--branco);
-    }
-
-    .hero-inner {
-      width: min(900px, calc(100% - 40px));
-      margin: 0 auto;
-      padding: 70px 0 66px;
-    }
-
-    .eyebrow {
-      margin: 0 0 10px;
-      color: #8EB4FF;
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 1.6px;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(36px, 6vw, 58px);
-      line-height: 1.08;
-      letter-spacing: -1.8px;
-    }
-
-    .hero p {
-      max-width: 720px;
-      margin: 20px 0 0;
-      color: #D5DCEB;
-      font-size: 18px;
-    }
-
-    .updated {
-      display: inline-block;
-      margin-top: 24px;
-      padding: 8px 12px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 999px;
-      color: #EDF2FF;
-      font-size: 13px;
-      background: rgba(255, 255, 255, 0.05);
-    }
-
-    main {
-      width: min(900px, calc(100% - 40px));
-      margin: 0 auto;
-      padding: 46px 0 70px;
-    }
-
-    .notice {
-      margin-bottom: 30px;
-      padding: 20px 22px;
-      border-left: 4px solid var(--azul);
-      border-radius: 0 14px 14px 0;
-      background: var(--azul-claro);
-    }
-
-    .notice strong {
-      color: var(--titulo);
-    }
-
-    article {
-      background: var(--branco);
-      border: 1px solid var(--borda);
-      border-radius: 22px;
-      padding: clamp(24px, 5vw, 48px);
-      box-shadow: 0 18px 45px rgba(23, 32, 51, 0.06);
-    }
-
-    section + section {
-      margin-top: 38px;
-      padding-top: 34px;
-      border-top: 1px solid var(--borda);
-    }
-
-    h2 {
-      margin: 0 0 14px;
-      color: var(--titulo);
-      font-size: 23px;
-      line-height: 1.3;
-      letter-spacing: -0.35px;
-    }
-
-    h3 {
-      margin: 24px 0 8px;
-      color: var(--titulo);
-      font-size: 17px;
-    }
-
-    p {
-      margin: 0 0 14px;
-    }
-
-    ul {
-      margin: 10px 0 14px;
-      padding-left: 23px;
-    }
-
-    li + li {
-      margin-top: 8px;
-    }
-
-    .plan-box {
-      margin: 18px 0;
-      padding: 20px 22px;
-      border: 1px solid #D8E3FF;
-      border-radius: 15px;
-      background: #F7F9FF;
-    }
-
-    .plan-box strong {
-      color: var(--titulo);
-    }
-
-    .contact-box {
-      margin-top: 18px;
-      padding: 20px;
-      border: 1px solid #D8E3FF;
-      border-radius: 15px;
-      background: #F7F9FF;
-    }
-
-    .contact-box p:last-child,
-    .plan-box p:last-child {
-      margin-bottom: 0;
-    }
-
-    footer {
-      background: var(--titulo);
-      color: #BFC8D8;
-    }
-
-    .footer-inner {
-      width: min(1080px, calc(100% - 40px));
-      margin: 0 auto;
-      padding: 30px 0;
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-      font-size: 13px;
-    }
-
-    .footer-inner a {
-      color: #EDF2FF;
-    }
-
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; }
+    a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; border-radius: 3px; }
+    .topbar-inner, .footer-inner { width: min(1160px, calc(100% - 40px)); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .topbar-inner { min-height: 84px; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; font-weight: 800; min-width: 0; }
+    .brand img { width: var(--logo-width); height: auto; }
+    .brand .app-icon { width: 44px; height: 44px; border-radius: 12px; }
+    .brand-word { font-size: 20px; letter-spacing: -.65px; }
+    .brand-word span { color: var(--gold); }
+    .back-link { color: inherit; text-decoration: none; font-size: 14px; font-weight: 700; }
+    .back-link:hover { text-decoration: underline; }
+    .hero { position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; pointer-events: none; width: 570px; height: 570px; border: 1px solid var(--ring); border-radius: 50%; right: -190px; top: -235px; box-shadow: 0 0 0 65px var(--ring-soft), 0 0 0 130px var(--ring-soft); }
+    .hero-inner { position: relative; width: min(960px, calc(100% - 40px)); margin: 0 auto; padding: 60px 0 74px; }
+    .hero .eyebrow { margin: 0 0 14px; color: var(--accent-text); font-size: 12px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(34px, 5.4vw, 60px); line-height: 1.08; letter-spacing: -.045em; }
+    .hero p { max-width: 720px; margin: 18px 0 0; color: var(--hero-muted); font-size: 18px; }
+    .updated { display: inline-block; margin-top: 24px; padding: 7px 14px; border: 1px solid var(--date-border); border-radius: 999px; font-size: 13px; font-weight: 650; color: var(--date-text); background: var(--date-bg); }
+    main { width: min(960px, calc(100% - 40px)); margin: 0 auto; padding: 42px 0 78px; }
+    .notice { margin-bottom: 26px; padding: 20px 24px; border-left: 4px solid var(--accent); border-radius: 0 18px 18px 0; background: var(--notice); }
+    .notice strong, .info-box strong { color: var(--heading); }
+    article { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: clamp(24px, 5vw, 52px); box-shadow: 0 20px 55px var(--shadow); overflow-wrap: anywhere; }
+    article section + section { margin-top: 34px; padding-top: 32px; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 14px; color: var(--heading); font-size: clamp(20px, 2.6vw, 25px); line-height: 1.3; letter-spacing: -.025em; }
+    p { margin: 0 0 14px; }
+    ul, ol { margin: 10px 0 16px; padding-left: 24px; }
+    li + li { margin-top: 8px; }
+    li::marker { color: var(--link); }
+    .info-box, .contact-box { margin: 18px 0; padding: 19px 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--notice); }
+    .contact-box p:last-child, .info-box p:last-child { margin-bottom: 0; }
+    footer { background: var(--footer); color: #d4dddd; }
+    .footer-inner { padding: 36px 0; flex-wrap: wrap; }
+    .footer-logo { width: var(--footer-logo-width); height: auto; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; font-size: 14px; font-weight: 600; }
+    footer a { color: #f0f5f4; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .footer-bottom { width: min(1160px, calc(100% - 40px)); margin: 0 auto; padding: 20px 0 30px; border-top: 1px solid rgba(255,255,255,.12); font-size: 13px; text-align: center; }
     @media (max-width: 640px) {
-      .topbar-inner {
-        padding: 17px 0;
-      }
-
-      .brand-mark {
-        width: 38px;
-        height: 38px;
-        font-size: 15px;
-      }
-
-      .back-link {
-        font-size: 13px;
-      }
-
-      .hero-inner {
-        padding: 52px 0 50px;
-      }
-
-      .hero p {
-        font-size: 16px;
-      }
-
-      main {
-        padding-top: 30px;
-      }
-
-      article {
-        border-radius: 18px;
-      }
+      .topbar-inner, .footer-inner, .footer-bottom, .hero-inner, main { width: calc(100% - 32px); }
+      .topbar-inner { min-height: 68px; gap: 12px; flex-wrap: wrap; }
+      .brand img { max-width: 170px; }
+      .brand .app-icon { width: 38px; height: 38px; }
+      .back-link { font-size: 13px; }
+      .hero-inner { padding: 42px 0 50px; }
+      .hero p { font-size: 16px; }
+      main { padding: 26px 0 48px; }
+      article { padding: 22px 18px; border-radius: 18px; }
+      .notice, .info-box, .contact-box { padding: 16px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 22px; }
     }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print { .topbar, footer, .hero::before { display: none; } body, .hero { background: white !important; color: black !important; } .hero p, .hero .eyebrow, .updated { color: black !important; } article { box-shadow: none; border: 0; padding: 0; } main, .hero-inner { width: 100%; } }
   </style>
+  <link rel="canonical" href="https://precaburalabs.com.br/orcafacil_site/termos/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Termos de Uso | OrçaFácil">
+  <meta property="og:description" content="Termos de Uso do aplicativo OrçaFácil, desenvolvido pela Precabura Labs.">
+  <meta property="og:url" content="https://precaburalabs.com.br/orcafacil_site/termos/">
+  <meta property="og:image" content="https://precaburalabs.com.br/orcafacil_site/assets/icone-premium.png">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" type="image/png" href="/orcafacil_site/assets/icone-premium.png">
 </head>
 
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="/orcafacil_site/" aria-label="OrçaFácil - página inicial">
-        <span class="brand-mark" aria-hidden="true">R$</span>
-        <span>ORÇAFÁCIL</span>
+        <img class="app-icon" src="/orcafacil_site/assets/icone-premium.png" alt="">
+        <span class="brand-word">Orça<span>Fácil</span></span>
       </a>
       <a class="back-link" href="/orcafacil_site/">← Voltar ao OrçaFácil</a>
     </div>
@@ -746,15 +544,14 @@
 
   <footer>
     <div class="footer-inner">
-      <span>© 2026 Precabura Labs · OrçaFácil. Todos os direitos reservados.</span>
-      <span>
-        <a href="/orcafacil_site/">OrçaFácil</a> ·
-        <a href="/orcafacil_site/privacidade/">Política de Privacidade</a> ·
-        <a href="/">Precabura Labs</a>
-      </span>
+      <a href="/" aria-label="Precabura Labs"><img class="footer-logo" src="/precabura-labs-logo-horizontal-slogan.png" alt="Precabura Labs"></a>
+      <nav class="footer-links" aria-label="Links institucionais"><a href="/orcafacil_site/">OrçaFácil</a><a href="/orcafacil_site/privacidade/">Política de Privacidade</a><a href="/">Precabura Labs</a></nav>
     </div>
+    <div class="footer-bottom">© 2026 Precabura Labs · OrçaFácil. Todos os direitos reservados.</div>
   </footer>
 </body>
 </html>
 <!-- Versão disponibilizada ao usuário em 27/09/2026 às 00:18. -->
 <!-- Versão disponibilizada em 27/11/2026 às 10:57 (Fortaleza). -->
+
+<!-- Revisão exclusivamente visual e metadados, disponibilizada em 27/11/2026 às 14:57 (Fortaleza). -->

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://precaburalabs.com.br/sitemap.xml
+# Disponibilizado em 27/11/2026 às 14:57 (Fortaleza)
