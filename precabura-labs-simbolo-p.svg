@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="250 178 623 718" role="img" aria-labelledby="title">
+<title id="title">Símbolo P da Precabura Labs</title>
+<defs>
+<linearGradient id="teal" x1="0" y1=".7" x2="1" y2=".1" gradientUnits="objectBoundingBox"><stop stop-color="#112A30"/><stop offset="1" stop-color="#17606B"/></linearGradient>
+<linearGradient id="dark" x1=".15" y1=".1" x2=".9" y2=".95"><stop stop-color="#1B343B"/><stop offset="1" stop-color="#101A20"/></linearGradient>
+<linearGradient id="copper" x1=".1" y1=".2" x2=".9" y2=".8"><stop stop-color="#DD9A6C"/><stop offset="1" stop-color="#AB633A"/></linearGradient>
+<clipPath id="upper"><path d="M258 187 Q258 183 264 183 L637 183 C772 183 832 249 855 333 C885 442 846 533 780 581 C752 601 721 614 690 628 L522 566 C486 552 483 529 511 514 L616 472 C650 458 661 435 644 416 C630 399 591 391 549 386 L337 364 L265 362 Q258 362 258 355 Z"/></clipPath>
+<clipPath id="lower"><path d="M256 850 L256 511 Q255 489 282 478 L433 419 Q452 411 471 416 L526 428 C556 434 560 455 534 468 L424 515 Q395 529 395 549 L395 557 L605 639 C650 657 651 702 609 725 L314 886 Q309 889 302 889 L267 889 Q256 889 256 878 Z"/></clipPath>
+</defs>
+<g clip-path="url(#upper)">
+<path fill="url(#dark)" d="M250 178H875V640H250Z"/>
+<path fill="url(#teal)" d="M250 178H875V285 C828 363 755 419 650 451 L613 475 L250 415Z"/>
+</g>
+<g clip-path="url(#lower)">
+<path fill="url(#copper)" d="M250 410H656V896H250Z"/>
+<path fill="url(#dark)" d="M250 408H560V475 L424 515 Q395 529 395 549 L395 738 Q395 756 376 769 L256 850 L250 854Z"/>
+</g>
+</svg>
+<!-- DEV-007 — 27/12/2026 às 14:26 (Fortaleza). -->
