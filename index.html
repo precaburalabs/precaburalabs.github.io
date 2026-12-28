@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Precabura Labs é uma empresa brasileira de desenvolvimento de softwares, aplicativos e soluções digitais."
+    content="Estúdio brasileiro de produtos digitais, automação, ferramentas Excel e jogos."
   >
 
   <meta name="theme-color" content="#0F1417">
@@ -20,812 +20,103 @@
   >
 
   <style>
-    :root {
-      --obsidiana: #0F1417;
-      --petroleo: #0E5A66;
-      --cobre: #C67F4E;
-      --marfim: #F5EFE6;
-      --branco: #FFFFFF;
-      --texto: #172126;
-      --texto-suave: #687378;
-      --linha: rgba(15, 20, 23, 0.10);
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--marfim);
-      color: var(--texto);
-      line-height: 1.6;
-    }
-
-    a {
-      text-decoration: none;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    .container {
-      width: min(1160px, calc(100% - 40px));
-      margin: 0 auto;
-    }
-
-    /* CABEÇALHO */
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(245, 239, 230, 0.95);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--linha);
-    }
-
-    nav {
-      min-height: 84px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 30px;
-    }
-
-    .logo-header img {
-      width: 215px;
-      height: auto;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-    }
-
-    .nav-links a {
-      color: var(--obsidiana);
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      transition: color 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--cobre);
-    }
-
-    /* HERO */
-
-    .hero {
-      position: relative;
-      min-height: 700px;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      background:
-        radial-gradient(
-          circle at 82% 32%,
-          rgba(14, 90, 102, 0.12),
-          transparent 31%
-        ),
-        var(--marfim);
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      width: 500px;
-      height: 500px;
-      border: 1px solid rgba(14, 90, 102, 0.10);
-      border-radius: 50%;
-      right: -180px;
-      top: 80px;
-    }
-
-    .hero-grid {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 70px;
-      align-items: center;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--petroleo);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      margin-bottom: 25px;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 34px;
-      height: 2px;
-      background: var(--cobre);
-    }
-
-    h1 {
-      color: var(--obsidiana);
-      font-size: clamp(48px, 6.5vw, 82px);
-      line-height: 0.98;
-      letter-spacing: -0.055em;
-      max-width: 780px;
-      margin-bottom: 28px;
-    }
-
-    h1 span {
-      color: var(--petroleo);
-    }
-
-    .hero-text {
-      max-width: 650px;
-      color: var(--texto-suave);
-      font-size: 19px;
-      margin-bottom: 38px;
-    }
-
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .button-primary {
-      display: inline-block;
-      background: var(--petroleo);
-      color: var(--branco);
-      padding: 15px 23px;
-      border-radius: 8px;
-      font-weight: 700;
-      transition: transform 0.2s ease, background 0.2s ease;
-    }
-
-    .button-primary:hover {
-      background: #0A4A54;
-      transform: translateY(-2px);
-    }
-
-    .button-secondary {
-      display: inline-block;
-      color: var(--obsidiana);
-      padding: 14px 5px;
-      font-weight: 700;
-      border-bottom: 2px solid var(--cobre);
-    }
-
-    .hero-symbol {
-      position: relative;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .hero-symbol::before {
-      content: "";
-      position: absolute;
-      width: 330px;
-      height: 330px;
-      background: rgba(255, 255, 255, 0.48);
-      border-radius: 50%;
-    }
-
-    .hero-symbol img {
-      position: relative;
-      z-index: 2;
-      width: min(390px, 90%);
-      filter: drop-shadow(0 28px 35px rgba(15, 20, 23, 0.14));
-    }
-
-    /* SEÇÕES */
-
-    section {
-      padding: 100px 0;
-    }
-
-    .section-label {
-      color: var(--cobre);
-      text-transform: uppercase;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.22em;
-      margin-bottom: 15px;
-    }
-
-    .section-title {
-      color: var(--obsidiana);
-      font-size: clamp(34px, 4vw, 52px);
-      line-height: 1.08;
-      letter-spacing: -0.035em;
-      margin-bottom: 20px;
-    }
-
-    .section-text {
-      color: var(--texto-suave);
-      font-size: 17px;
-    }
-
-    /* SOBRE */
-
-    .about {
-      background: var(--branco);
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 90px;
-      align-items: center;
-    }
-
-    .concept-card {
-      background: var(--obsidiana);
-      color: var(--branco);
-      padding: 52px;
-      border-radius: 18px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .concept-card::before {
-      content: "";
-      position: absolute;
-      width: 160px;
-      height: 4px;
-      background: var(--cobre);
-      left: 52px;
-      top: 0;
-    }
-
-    .concept-card h3 {
-      font-size: 28px;
-      line-height: 1.2;
-      margin-bottom: 20px;
-    }
-
-    .concept-card p {
-      color: #BCC6C9;
-    }
-
-    /* PRINCÍPIOS */
-
-    .principles {
-      background: var(--marfim);
-    }
-
-    .principles-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-      margin-top: 45px;
-    }
-
-    .principle {
-      border-top: 1px solid rgba(15, 20, 23, 0.20);
-      padding-top: 24px;
-    }
-
-    .principle-number {
-      color: var(--cobre);
-      font-size: 13px;
-      font-weight: 800;
-      margin-bottom: 14px;
-    }
-
-    .principle h3 {
-      color: var(--obsidiana);
-      font-size: 21px;
-      margin-bottom: 9px;
-    }
-
-    .principle p {
-      color: var(--texto-suave);
-      font-size: 15px;
-    }
-
-    /* PRODUTOS */
-
-    .products {
-      background: var(--petroleo);
-      color: var(--branco);
-    }
-
-    .products .section-label {
-      color: #E2A377;
-    }
-
-    .products .section-title {
-      color: var(--branco);
-    }
-
-    .products .section-text {
-      color: #C5D6D9;
-      max-width: 700px;
-    }
-
-    .product-card {
-      margin-top: 48px;
-      background: var(--branco);
-      color: var(--texto);
-      border-radius: 20px;
-      padding: 42px;
-      display: grid;
-      grid-template-columns: auto 1fr auto;
-      gap: 30px;
-      align-items: center;
-    }
-
-    .product-icon {
-      width: 76px;
-      height: 76px;
-      border-radius: 18px;
-      background: #EDF3FF;
-      color: #246BFD;
-      display: grid;
-      place-items: center;
-      font-size: 23px;
-      font-weight: 900;
-    }
-
-    .product-card h3 {
-      color: var(--obsidiana);
-      font-size: 28px;
-      margin-bottom: 5px;
-    }
-
-    .product-card p {
-      color: var(--texto-suave);
-    }
-
-    .product-link {
-      color: var(--petroleo);
-      font-weight: 800;
-      white-space: nowrap;
-    }
-
-
-    .feira-product-card {margin-top:20px; box-shadow:0 16px 32px rgba(0,0,0,.12)}
-    .feira-product-icon {background:#eaf6ed;overflow:hidden;padding:9px}
-    .feira-product-icon img {width:100%;height:100%;object-fit:contain}
-    .feira-status {display:inline-block;color:#166b43;background:#e8f5e9;font-size:10px;font-weight:800;letter-spacing:.12em;border-radius:30px;padding:5px 10px;margin-bottom:9px}
-
-    /* CONTATO */
-
-    .contact {
-      background: var(--branco);
-    }
-
-    .contact-box {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      align-items: center;
-      gap: 50px;
-      border-bottom: 1px solid var(--linha);
-      padding-bottom: 70px;
-    }
-
-    .contact-email {
-      color: var(--petroleo);
-      font-weight: 800;
-      font-size: 18px;
-    }
-
-    /* RODAPÉ */
-
-    footer {
-      background: var(--obsidiana);
-      color: #AEB8BC;
-      padding: 55px 0 30px;
-    }
-
-    .footer-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 40px;
-      padding-bottom: 40px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.10);
-    }
-
-    .footer-logo {
-      width: 190px;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 26px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links a {
-      color: #D7DDDF;
-      font-size: 14px;
-    }
-
-    .footer-links a:hover {
-      color: var(--cobre);
-    }
-
-    .footer-bottom {
-      padding-top: 28px;
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      font-size: 13px;
-    }
-
-    /* RESPONSIVO */
-
-    @media (max-width: 850px) {
-      .nav-links {
-        display: none;
-      }
-
-      .hero {
-        min-height: auto;
-        padding: 80px 0;
-      }
-
-      .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 55px;
-      }
-
-      .hero-symbol {
-        order: -1;
-      }
-
-      .hero-symbol img {
-        width: 230px;
-      }
-
-      .hero-symbol::before {
-        width: 220px;
-        height: 220px;
-      }
-
-      .about-grid {
-        grid-template-columns: 1fr;
-        gap: 50px;
-      }
-
-      .principles-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
-
-      .product-card {
-        grid-template-columns: 1fr;
-      }
-
-      .contact-box {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-top,
-      .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .container {
-        width: min(100% - 28px, 1160px);
-      }
-
-      .logo-header img {
-        width: 175px;
-      }
-
-      section {
-        padding: 75px 0;
-      }
-
-      .concept-card {
-        padding: 38px 28px;
-      }
-
-      .concept-card::before {
-        left: 28px;
-      }
-
-      .product-card {
-        padding: 30px;
-      }
-    }
-  </style>
+:root{--obsidiana:#0F1417;--petroleo:#0E5A66;--cobre:#C67F4E;--marfim:#F5EFE6;--branco:#fff;--texto:#172126;--suave:#536167;--line:#ded8d0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--marfim);color:var(--texto);font:16px/1.6 Arial,Helvetica,sans-serif}a{color:var(--petroleo);text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--cobre);outline-offset:4px}img{max-width:100%;display:block}h1,h2,h3,p{margin:0}button{font:inherit;cursor:pointer}.container{width:min(1160px,calc(100% - 40px));margin:auto}header{position:sticky;top:0;z-index:10;background:#f5efe6f5;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:12px 0}.logo img{width:200px}.links{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.links a{font-size:14px;font-weight:700;color:var(--texto)}.language{border:1px solid var(--line);background:#fff;border-radius:9px;display:flex;padding:3px;gap:2px}.language button{background:transparent;border:0;padding:6px 9px;color:var(--petroleo);font-weight:700;border-radius:6px}.language button[aria-pressed=true]{background:var(--petroleo);color:white}.hero{padding:100px 0 84px;background:radial-gradient(ellipse at 85% 35%,#0e5a661f,transparent 42%)}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center}.hero-symbol{width:min(360px,90%);height:auto;aspect-ratio:623/718;margin:auto;filter:drop-shadow(0 20px 25px #0f141722)}.eyebrow,.section-label{color:var(--petroleo);font-size:12px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;margin-bottom:14px}.eyebrow:before{content:"";display:inline-block;width:30px;height:2px;background:var(--cobre);vertical-align:middle;margin-right:10px}h1{font-size:clamp(45px,6.8vw,80px);line-height:1.02;letter-spacing:-.055em;color:var(--obsidiana);margin-bottom:24px}h1 span{color:var(--petroleo)}.hero-text{font-size:20px;color:var(--suave);max-width:650px}.actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:30px}.primary{background:var(--petroleo);color:white;padding:14px 22px;border-radius:9px;font-weight:700}.secondary{border-bottom:2px solid var(--cobre);font-weight:700;padding:8px 0}section{padding:72px 0}.section-title{font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-.035em;margin-bottom:14px}.section-text{font-size:18px;color:var(--suave);max-width:780px}.ecosystem{background:white}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}.tile{border:1px solid var(--line);border-radius:16px;padding:24px;display:block;background:white;color:var(--texto);transition:transform .2s,border-color .2s}.tile:hover{transform:translateY(-3px);border-color:var(--petroleo)}.tile b{display:block;font-size:21px;margin:10px 0}.tile p{font-size:15px;color:var(--suave)}.tile .num{font-weight:800;color:var(--petroleo);font-size:13px}.area{border-top:1px solid var(--line)}.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.item{border:1px solid var(--line);background:white;border-radius:17px;padding:26px;display:flex;gap:18px;align-items:flex-start;min-width:0}.product-icon{width:66px;height:66px;object-fit:contain;border-radius:12px;background:#f5f5f5}.item h3{font-size:24px;margin:5px 0 8px}.item p{color:var(--suave)}.status{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.07em;color:#0e5a66;background:#e8f2f1;border-radius:99px;padding:4px 10px;text-transform:uppercase}.product-link{display:inline-block;margin-top:14px;font-weight:700}.games{background:#141126;color:#fff;position:relative;overflow:hidden}.games .section-label{color:#e0b8ff}.games .section-text{color:#d8cfe9}.game-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}.game-art{min-height:290px;border:1px solid #685288;border-radius:20px;background:radial-gradient(ellipse at 30% 20%,#6d2c8266,transparent 50%),radial-gradient(ellipse at 80% 75%,#166e9477,transparent 55%),#1e1733;display:grid;place-content:center;text-align:center;padding:30px}.game-art strong{font-size:clamp(32px,4vw,54px);line-height:1.05;color:#f3dbff;text-shadow:0 0 24px #b661e5}.game-art p{color:#d8cfe9;margin-top:18px;font-size:14px}.game-features{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0}.game-features span{border:1px solid #685288;border-radius:99px;padding:7px 12px;color:#eee4ff;font-size:13px}.platforms{background:white}.platform-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.platform{border:1px solid var(--line);border-radius:12px;padding:18px;display:block;color:var(--texto);font-weight:700}.platform small{display:block;font-weight:400;color:var(--suave)}.note{font-size:13px;color:var(--suave);margin-top:20px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.concept{padding:35px;background:var(--obsidiana);color:#fff;border-radius:17px;border-top:4px solid var(--cobre)}.concept p{color:#c2cdd0;margin-top:12px}.contact{background:#fff}.contact a{display:inline-block;margin-top:20px;font-weight:700;overflow-wrap:anywhere}footer{background:var(--obsidiana);color:#c2cdd0;padding:40px 0}.footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}.footer-grid img{width:185px}.footer-links{display:flex;flex-wrap:wrap;gap:18px}.footer-links a{color:#d7dddf;font-size:14px}.footer-bottom{font-size:13px;border-top:1px solid #ffffff26;margin-top:26px;padding-top:22px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:900px){.hero-grid,.game-grid,.about-grid{grid-template-columns:1fr}.hero{padding:55px 0}.hero-symbol{width:220px;grid-row:1}.tiles{grid-template-columns:repeat(2,1fr)}.links{order:3;width:100%;gap:15px;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.links a{white-space:nowrap}html{scroll-padding-top:135px}}@media(max-width:570px){.container{width:calc(100% - 28px)}.logo img{width:160px}.items,.platform-grid{grid-template-columns:1fr}.tiles{gap:10px}.tile{padding:16px}.tile b{font-size:18px}.item{padding:20px}.hero-text,.section-text{font-size:16px}section{padding:52px 0}.game-art{min-height:220px}.game-grid{gap:25px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* DEV-002 — visual system */
+.hero h1 .headline-first{color:var(--obsidiana)}
+.tile-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.area-icon,.product-illustration,.platform-icon{display:grid;place-items:center;flex:none;border-radius:13px}
+.area-icon{width:54px;height:54px}.area-icon.apps,.platform-icon.code{background:#e4f1f2;color:#0e5a66}.area-icon.excel,.platform-icon.excel{background:#e4f3e7;color:#17683b}.area-icon.automation{background:#fff0dc;color:#a65d0c}.area-icon.games,.platform-icon.games{background:#efe7fc;color:#6639a5}
+.tile{min-height:170px;box-shadow:0 8px 24px #0f141708}.tile b{margin-top:16px}.tile .num{color:#687378}
+#produtos .section-label{color:#0e5a66}#excel .section-label{color:#17683b}#automacoes .section-label{color:#9a500d}
+#produtos{background:#f5efe6}#excel{background:#edf5ee}#automacoes{background:#f8f1e7}
+.item{min-height:166px;box-shadow:0 8px 20px #0f141707}.item h3{letter-spacing:-.025em}
+.product-illustration{width:66px;height:66px}.product-illustration svg{width:38px;height:38px}.product-illustration.escolar{background:#112b4d;color:#f4c64b}.product-illustration.baratao{background:#e5f2ef;color:#0e5a66}.product-illustration.actor{background:#fff0dc;color:#a65d0c}
+#excel .item.escolar{border-left:4px solid #17683b}#automacoes .item.actor{border-left:4px solid #b36b1a}
+.platform-brand{display:flex;align-items:center;gap:12px;min-height:44px;margin-bottom:10px}.platform-brand img{object-fit:contain;object-position:left center;max-width:105px}.platform-brand img[hidden]{display:none}.platform-brand span[hidden]{display:none}.platform-icon{width:42px;height:42px}.platform-icon svg{width:22px;height:22px}.platform-icon.cloud{background:#fff1e0;color:#a65d0c}.platform-icon.mobile{background:#e2f1fc;color:#175b88}.platform{min-height:112px;transition:box-shadow .2s,border-color .2s}.platform:hover{border-color:var(--petroleo);box-shadow:0 6px 20px #0f141710}
+.game-status{display:inline-block;margin-bottom:14px;padding:5px 10px;border:1px solid #a589cb;border-radius:99px;color:#e9d5ff;font-size:11px;font-weight:bold;letter-spacing:.1em}
+.game-art{position:relative;isolation:isolate;overflow:hidden;min-height:330px;box-shadow:0 25px 60px #07031066;background:radial-gradient(ellipse at 50% 70%,#9356d733,transparent 50%),radial-gradient(ellipse at 80% 30%,#1e8ac044,transparent 45%),#1e1733}.game-art:after{content:"";position:absolute;z-index:-1;inset:45% -30% -70%;background:repeating-linear-gradient(90deg,#bb8df527 0 1px,transparent 1px 45px),repeating-linear-gradient(0deg,#bb8df527 0 1px,transparent 1px 45px);transform:perspective(240px) rotateX(45deg);transform-origin:top center}
+.game-orbit{position:absolute;inset:0;display:grid;place-items:center;z-index:-1;opacity:.85}.game-orbit i{position:absolute;width:72%;aspect-ratio:1;border:1px solid #c796ff55;border-radius:50%;box-shadow:0 0 35px #c796ff22;transform:rotateX(55deg) rotate(-18deg)}.game-orbit i:nth-child(2){width:85%;transform:rotateY(45deg) rotate(28deg);border-color:#7edbff55}.game-orbit i:nth-child(3){width:58%;transform:rotateY(20deg) rotateX(20deg)}
+.game-studio{display:block;letter-spacing:.24em;font-size:11px;font-weight:bold;color:#d8b4fe;margin-bottom:16px}.game-wordmark strong{display:block;letter-spacing:-.04em}.game-art p{max-width:300px;margin:20px auto 0}
+@media(max-width:570px){.tile{min-height:160px}.area-icon{width:44px;height:44px}.area-icon svg{width:24px;height:24px}.item{min-height:0}.product-illustration{width:54px;height:54px}.product-illustration svg{width:30px;height:30px}.game-art{min-height:260px}.platform{min-height:100px}}
+
+/* DEV-003 — commercial showcase and game preview */
+.product-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}.product-tags span{display:inline-block;font-size:12px;font-weight:600;background:#f2f4f3;border:1px solid #e3e7e5;color:#425256;border-radius:6px;padding:4px 8px}.item>div:last-child{min-width:0;flex:1}.item .inquiry{display:inline-flex;align-items:center;gap:8px;background:#f2f7f6;border:1px solid #d7e6e2;border-radius:8px;padding:8px 12px;font-size:14px}.item .inquiry:hover{background:#e2efec}.item.escolar .inquiry{background:#eaf3ed;border-color:#d3e4d8;color:#17683b}.item.actor .inquiry{background:#fff4e5;border-color:#eedec7;color:#86500b}
+#excel .items,#automacoes .items{grid-template-columns:1fr}#excel .item,#automacoes .item{max-width:850px;min-height:0}#excel .item.escolar{background:linear-gradient(110deg,#fff 75%,#f5f8f4)}#automacoes .item.actor{background:linear-gradient(110deg,#fff 75%,#fffbf4)}
+.game-details{margin-top:42px;border-top:1px solid #ffffff25;padding-top:30px}.game-details-head h3{font-size:25px;letter-spacing:-.025em;margin:0 0 8px}.game-details-head p{color:#cfc3e0;font-size:15px}.game-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.game-steps article{border:1px solid #ffffff22;border-radius:13px;background:#ffffff08;padding:19px}.game-step-number{font-size:12px;color:#d4a8ff;font-weight:bold;letter-spacing:.12em}.game-steps h4{font-size:19px;margin:8px 0 5px}.game-steps p{font-size:14px;color:#d8cfe9}.media-pending{margin-top:20px;border:1px dashed #9978be;border-radius:13px;padding:18px;display:flex;align-items:center;gap:15px;color:#e5d1ff}.media-pending svg{flex:none}.media-pending p{color:#d8cfe9;font-size:14px}
+@media(max-width:760px){.game-steps{grid-template-columns:repeat(2,1fr)}}@media(max-width:420px){.game-steps{grid-template-columns:1fr}.item{gap:12px}.product-tags span{font-size:11px}}
+
+/* DEV-004 — approved concept poster, with fallback until asset is committed */
+.game-grid{grid-template-columns:1fr;gap:25px}.game-grid>div:first-child{max-width:850px}.game-poster{margin:0;width:100%;min-width:0}.game-poster-image{display:block;width:100%;height:auto;border-radius:20px;border:1px solid #685288;box-shadow:0 25px 60px #07031066}.game-poster-image[hidden],.game-poster .game-art[hidden]{display:none!important}.game-poster figcaption{color:#cfc3e0;font-size:13px;margin-top:12px}.game-poster .game-art{width:100%}
+@media(max-width:570px){.game-poster-image{border-radius:12px}.game-poster figcaption{font-size:12px}}
+
+/* DEV-004A — pre-release platform attribution, plain text per Roblox Badge Guidelines v2.0 p.7 */
+.game-platform-note{color:#e2d8ed;font-size:15px;font-weight:400;margin:0 0 12px;letter-spacing:normal;text-transform:none}
+
+/* DEV-005 — platform attribution, commercial navigation and accessibility */
+.skip-link{position:fixed;top:8px;left:12px;transform:translateY(-200%);z-index:1000;background:#0f1417;color:white;padding:12px 18px;border-radius:8px;font-weight:700}.skip-link:focus{transform:none}.brand-attribution{margin-top:8px;font-size:12px}.platform-grid{align-items:stretch}.platform-brand{min-height:48px}.contact-paths{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:22px}.contact-paths a{border:1px solid #d7e6e2;padding:8px 13px;border-radius:8px;margin-top:0;font-size:14px}.contact-paths a:hover{background:#e8f2f1}#conteudo{scroll-margin-top:0}.item a,.contact a,.platform{overflow-wrap:anywhere}
+@media(max-width:570px){.contact-paths{gap:8px}.contact-paths a{flex:1 1 100%}.links{scrollbar-width:thin}.logo img{max-width:160px}.game-poster-image{object-fit:contain}}
+ 
+/* DEV-006 — Pontelê and Escolar360 commercial card */
+.item.pontele{border-left:4px solid #803e55}.pontele-logo{width:112px;height:auto;flex:none;align-self:flex-start;border-radius:10px;object-fit:contain;background:#fff8f6}.item.pontele .inquiry{background:#fff3f4;border-color:#ead2d9;color:#71334b}.item.pontele .product-tags span{background:#fff4f5;color:#71334b;border-color:#ecd7dd}.purchase-link{display:inline-flex;gap:10px;align-items:center;padding:12px 18px;background:#17683b;color:white;border-radius:9px;font-weight:700}.purchase-link:hover{background:#114d2d}.checkout-note{font-size:12px!important;margin-top:8px;color:var(--suave)}.purchase-status{color:#17683b;background:#e4f3e7}
+@media(max-width:570px){.pontele-logo{width:86px}.purchase-link{font-size:14px}}
+
+/* DEV-009 — unified digital products catalog */
+.apps-catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px;align-items:stretch}
+.app-card{min-width:0;display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px #0f141708;transition:border-color .2s,box-shadow .2s}
+.app-card:hover{border-color:#c3d4d4;box-shadow:0 12px 32px #0f141712}
+.app-media{height:154px;display:flex;align-items:center;justify-content:center;margin:12px 12px 0;border-radius:12px;background:#f6f3ee;overflow:hidden;padding:18px}
+.app-media img{display:block;object-fit:contain;width:auto;height:auto;max-width:min(100%,265px);max-height:112px}
+.app-media-orcafacil img,.app-media-feiraesperta img{max-height:106px;max-width:220px}
+.app-media-pontele img{max-height:112px;max-width:160px}
+.app-media-baratao{background:#172126}
+.app-media-baratao img{width:min(100%,300px);max-width:300px;height:auto;max-height:112px}
+.app-content{display:flex;flex-direction:column;flex:1;padding:22px 24px 24px;min-width:0}
+.app-status{align-self:flex-start;display:inline-block;padding:4px 9px;border-radius:6px;font-size:11px;line-height:1.5;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:#f2f3f3;color:#536167}
+.app-status.app-available{background:#e4f3e7;color:#17683b}
+.app-card h3{margin:12px 0 10px;font-size:clamp(22px,2.5vw,27px);line-height:1.18;letter-spacing:-.035em;color:var(--texto)}
+.app-description{color:var(--suave);font-size:16px;line-height:1.65;margin-bottom:16px}
+.app-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;margin-bottom:20px;padding-top:8px}
+.app-tags span{border:1px solid #e4e6e4;background:#f7f8f7;color:#46565a;border-radius:6px;padding:5px 9px;font-weight:600;font-size:12px}
+.app-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:12px 16px;min-height:48px;background:var(--petroleo);border:1px solid var(--petroleo);border-radius:9px;color:#fff;font-size:15px;font-weight:700}
+.app-cta:hover{background:#124650;border-color:#124650}.app-cta span:last-child{font-size:19px;line-height:1;flex:none}
+@media(max-width:720px){.apps-catalog{grid-template-columns:1fr;gap:16px}.app-content{padding:18px 20px 20px}.app-media{height:145px}.app-description{font-size:15px}}
+@media(max-width:380px){.app-media{margin:9px 9px 0;padding:12px}.app-content{padding:16px}.app-tags{gap:5px}.app-tags span{font-size:11px}}
+
+/* DEV-011 — commercial WhatsApp with bilingual prefilled messages */
+.whatsapp-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 16px;border:1px solid #17683b;background:#17683b;color:white!important;font-weight:700;border-radius:9px;line-height:1.35;text-decoration:none}
+.whatsapp-cta:hover{background:#114d2d;border-color:#114d2d}.whatsapp-cta svg{flex:none}.whatsapp-cta span:last-child{margin-left:auto;flex:none}.app-contact-actions{display:flex;flex-direction:column;gap:8px}.app-contact-actions .whatsapp-cta{width:100%;justify-content:flex-start}.email-alternative{font-size:13px;color:var(--petroleo);text-decoration:underline;text-underline-offset:3px;font-weight:600}.inquiry-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 15px;margin-top:14px}.inquiry-actions .whatsapp-cta{margin:0}.official-contact{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:22px}.official-contact a{margin:0}.official-contact .contact-email{color:var(--petroleo);text-decoration:underline;text-underline-offset:3px}.contact-number{flex-basis:100%;font-size:14px;color:var(--suave)}.app-card .app-cta{min-height:48px}
+@media(max-width:570px){.official-contact{align-items:flex-start;flex-direction:column}.official-contact .whatsapp-cta,.inquiry-actions .whatsapp-cta{max-width:100%}.app-contact-actions{gap:10px}}
+</style>
   <link rel="canonical" href="https://precaburalabs.com.br/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Precabura Labs | Cada desafio, uma nova solução.">
-  <meta property="og:description" content="Precabura Labs é uma empresa brasileira de desenvolvimento de softwares, aplicativos e soluções digitais.">
+  <meta property="og:description" content="Estúdio brasileiro de produtos digitais, automação, ferramentas Excel e jogos.">
   <meta property="og:url" content="https://precaburalabs.com.br/">
   <meta property="og:image" content="https://precaburalabs.com.br/precabura-labs-logo-principal.png">
   <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Precabura Labs | Cada desafio, uma nova solução.">
+  <meta name="twitter:description" content="Aplicativos, ferramentas de gestão, automações e jogos da Precabura Labs.">
+  <meta name="twitter:image" content="https://precaburalabs.com.br/precabura-labs-logo-principal.png">
 </head>
-
-<body>
-
-<header>
-  <div class="container">
-    <nav>
-
-      <a href="/" class="logo-header">
-        <img
-          src="precabura-labs-logo-principal.png"
-          alt="Precabura Labs"
-        >
-      </a>
-
-      <div class="nav-links">
-        <a href="#sobre">Sobre</a>
-        <a href="#principios">Nossa visão</a>
-        <a href="#produtos">Produtos</a>
-        <a href="#contato">Contato</a>
-      </div>
-
-    </nav>
-  </div>
-</header>
-
-<main>
-
-  <section class="hero">
-    <div class="container hero-grid">
-
-      <div>
-        <div class="eyebrow">
-          Tecnologia · Raciocínio · Solução
-        </div>
-
-        <h1>
-          Cada desafio,<br>
-          <span>uma nova solução.</span>
-        </h1>
-
-        <p class="hero-text">
-          Desenvolvemos softwares, aplicativos e produtos digitais
-          que transformam necessidades reais em soluções simples,
-          inteligentes e eficientes.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#produtos" class="button-primary">
-            Conheça nossos produtos
-          </a>
-
-          <a href="#sobre" class="button-secondary">
-            Conheça a Precabura
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-symbol">
-        <img
-          src="precabura-labs-simbolo-p.png"
-          alt="Símbolo da Precabura Labs"
-        >
-      </div>
-
-    </div>
-  </section>
-
-  <section class="about" id="sobre">
-    <div class="container about-grid">
-
-      <div>
-        <div class="section-label">Precabura Labs</div>
-
-        <h2 class="section-title">
-          Tecnologia criada para resolver.
-        </h2>
-
-        <p class="section-text">
-          A Precabura Labs nasce em Fortaleza, Ceará, com o propósito
-          de desenvolver softwares e produtos digitais capazes de
-          transformar desafios cotidianos em soluções práticas.
-          Nosso trabalho combina raciocínio, tecnologia e atenção
-          às necessidades reais de quem utiliza nossos produtos.
-        </p>
-      </div>
-
-      <div class="concept-card">
-        <h3>De cada desafio,<br>um novo caminho.</h3>
-
-        <p>
-          O símbolo da Precabura representa movimento e transformação:
-          o caminho entre o desafio e a solução. Uma ideia que orienta
-          a maneira como pensamos, desenvolvemos e evoluímos nossos
-          produtos.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="principles" id="principios">
-    <div class="container">
-
-      <div class="section-label">Nossa visão</div>
-
-      <h2 class="section-title">
-        Complexidade por trás.<br>
-        Simplicidade na frente.
-      </h2>
-
-      <div class="principles-grid">
-
-        <div class="principle">
-          <div class="principle-number">01</div>
-          <h3>Raciocínio</h3>
-          <p>
-            Entender profundamente o problema antes de construir
-            a solução.
-          </p>
-        </div>
-
-        <div class="principle">
-          <div class="principle-number">02</div>
-          <h3>Tecnologia</h3>
-          <p>
-            Utilizar tecnologia como ferramenta para tornar processos
-            mais inteligentes e eficientes.
-          </p>
-        </div>
-
-        <div class="principle">
-          <div class="principle-number">03</div>
-          <h3>Solução</h3>
-          <p>
-            Criar produtos claros, úteis e simples para quem realmente
-            vai utilizá-los.
-          </p>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section class="products" id="produtos">
-    <div class="container">
-
-      <div class="section-label">Produtos</div>
-
-      <h2 class="section-title">
-        Ideias que viram ferramentas.
-      </h2>
-
-      <p class="section-text">
-        Cada produto da Precabura Labs nasce de uma necessidade concreta
-        e evolui com um objetivo simples: resolver melhor.
-      </p>
-
-      <div class="product-card">
-
-        <div class="product-icon" style="background:#0B3639;overflow:hidden;">
-          <img src="/orcafacil_site/assets/icone-premium.png" alt="Ícone OrçaFácil" style="width:100%;height:100%;object-fit:contain;">
-        </div>
-
-        <div>
-          <h3>OrçaFácil</h3>
-          <p>
-            Criação e gerenciamento de orçamentos profissionais para
-            autônomos, prestadores de serviços e pequenos negócios.
-          </p>
-        </div>
-
-        <a href="/orcafacil_site/" class="product-link">
-          Conhecer →
-        </a>
-
-      </div>
-
-      <div class="product-card feira-product-card">
-        <div class="product-icon feira-product-icon">
-          <img src="/feiraesperta/feira_logo.png" alt="Símbolo FeiraEsperta">
-        </div>
-        <div>
-          <span class="feira-status">EM DESENVOLVIMENTO</span>
-          <h3>FeiraEsperta</h3>
-          <p>Uma forma mais inteligente de organizar suas compras, acompanhar preços e planejar sua economia no supermercado.</p>
-        </div>
-        <a href="/feiraesperta/" class="product-link">Conhecer →</a>
-      </div>
-
-      <div class="product-card" id="escolar360">
-        <div class="product-icon" style="background:#0d2035;color:#eac16c;">
-          <svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15V7a2 2 0 0 1 2-2h10l5 5 1 5v3h-3M6 18H3v-3M10 18h4M15 5v6h6"/><circle cx="8" cy="18" r="2"/><circle cx="16" cy="18" r="2"/><path d="M6 8h6v4H6z"/></svg>
-        </div>
-        <div>
-          <h3>Escolar360 Premium</h3>
-          <p>Organize alunos, rotas, mensalidades e despesas do transporte escolar. Sua van. Seu negócio. Tudo sob controle.</p>
-        </div>
-        <a href="/escolar360/" class="product-link">Conhecer →</a>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="contact" id="contato">
-    <div class="container">
-
-      <div class="contact-box">
-
-        <div>
-          <div class="section-label">Contato</div>
-
-          <h2 class="section-title">
-            Vamos transformar<br>
-            o próximo desafio?
-          </h2>
-
-          <p class="section-text">
-            Entre em contato com a Precabura Labs.
-          </p>
-        </div>
-
-        <a
-          class="contact-email"
-          href="mailto:precaburalabs@gmail.com"
-        >
-          precaburalabs@gmail.com
-        </a>
-
-      </div>
-
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="container">
-
-    <div class="footer-top">
-
-      <img
-        class="footer-logo"
-        src="precabura-labs-logo-branco-monocromatico.png"
-        alt="Precabura Labs"
-      >
-
-      <div class="footer-links">
-        <a href="orcafacil_site/">OrçaFácil</a>
-        <a href="/feiraesperta/">FeiraEsperta</a>
-        <a href="/privacidade/">Política de Privacidade</a>
-        <a href="/termos/">Termos de Uso</a>
-      </div>
-
-    </div>
-
-    <div class="footer-bottom">
-      <span>© 2026 Precabura Labs. Todos os direitos reservados.</span>
-      <span>Fortaleza · Ceará · Brasil</span>
-    </div>
-
-  </div>
-</footer>
-
-</body>
-</html>
-
-<!-- Versão disponibilizada ao usuário em 25/09/2026 às 03:01. -->
-
-<!-- Ícone oficial, links e metadados; disponibilizado em 27/11/2026 às 14:57 (Fortaleza). -->
+<body><a class="skip-link" href="#conteudo" data-en="Skip to content">Ir para o conteúdo</a><header><div class="container"><nav aria-label="Navegação principal"><a class="logo" href="/"><img src="precabura-labs-logo-principal.png" alt="Precabura Labs"></a><div class="links"><a href="#produtos"><span data-en="Apps">Apps</span></a><a href="#excel"><span data-en="Management">Gestão</span></a><a href="#automacoes"><span data-en="Automation">Automações</span></a><a href="#games"><span data-en="Games">Games</span></a><a href="#sobre"><span data-en="About">Sobre</span></a><a href="#contato"><span data-en="Contact">Contato</span></a></div><div class="language" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div></nav></div></header>
+<main id="conteudo" tabindex="-1"><section class="hero"><div class="container hero-grid"><div><div class="eyebrow" data-en="Technology without borders">Tecnologia sem fronteiras</div><h1><span class="headline-first" data-en="Every challenge,">Cada desafio,</span><br><span data-en="a new solution.">uma nova solução.</span></h1><p class="hero-text" data-en="We create digital products, automation, management tools and interactive experiences that turn ideas into solutions.">Criamos produtos digitais, automações, ferramentas de gestão e experiências interativas que transformam ideias em soluções.</p><div class="actions"><a class="primary" href="#ecossistema"><span data-en="Explore our ecosystem">Explore nosso ecossistema</span></a><a class="secondary" href="#sobre"><span data-en="About Precabura">Conheça a Precabura</span></a></div></div><img class="hero-symbol" src="precabura-labs-simbolo-p.svg" width="623" height="718" alt="Símbolo da Precabura Labs" decoding="async"></div></section>
+<section class="ecosystem" id="ecossistema"><div class="container"><div class="section-label" data-en="Our areas of expertise">Nossas áreas de atuação</div><h2 class="section-title" data-en="One studio. Four worlds.">Um estúdio. Quatro universos.</h2><div class="tiles"><a class="tile" href="#produtos"><div class="tile-top"><span class="area-icon apps"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 14h3m3 0h2m-8 3h8"/></svg></span><span class="num">01</span></div><b>Apps</b><p data-en="Apps and web applications.">Aplicativos e sistemas web.</p></a><a class="tile" href="#excel"><div class="tile-top"><span class="area-icon excel"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></span><span class="num">02</span></div><b data-en="Management">Gestão</b><p data-en="Professional management tools for Microsoft Excel.">Ferramentas profissionais de gestão para Microsoft Excel.</p></a><a class="tile" href="#automacoes"><div class="tile-top"><span class="area-icon automation"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12h4.5V5h4.5M12 12v7h4.5"/></svg></span><span class="num">03</span></div><b>Automation</b><p data-en="Data and process automation.">Dados e processos automatizados.</p></a><a class="tile" href="#games"><div class="tile-top"><span class="area-icon games"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10c2 0 3.2 1.4 3.8 4l1 4.5c.6 3-2.3 4.5-4.2 2.5l-2.4-2.5H8.8L6.4 18C4.5 20 1.6 18.5 2.2 15.5L3.2 11C3.8 8.4 5 7 7 7Z"/><path d="M6 11v4m-2-2h4m8-1h.01m3 2h.01"/></svg></span><span class="num">04</span></div><b>Games</b><p data-en="Games and interactive experiences.">Jogos e experiências interativas.</p></a></div></div></section>
+<section class="area" id="produtos"><div class="container"><div class="section-label">Precabura Apps</div><h2 class="section-title" data-en="Digital products">Produtos digitais</h2><p class="section-text" data-en="Solutions designed to simplify everyday life, expand possibilities and connect you with new opportunities.">Soluções pensadas para facilitar o dia a dia, ampliar possibilidades e conectar você a novas oportunidades.</p><div class="apps-catalog"><article class="app-card" id="orcafacil"><div class="app-media app-media-orcafacil"><img src="/orcafacil_site/assets/icone-premium.png" alt="OrçaFácil" loading="lazy" decoding="async"></div><div class="app-content"><span class="app-status app-available" data-en="Available">Disponível</span><h3>OrçaFácil</h3><p class="app-description" data-en="Create and organize professional quotes easily. Present your services professionally and gain more control over your daily work.">Crie e organize orçamentos profissionais com praticidade. Apresente seus serviços de forma profissional e tenha mais controle sobre sua rotina de trabalho.</p><div class="app-tags"><span data-en="Quotes">Orçamentos</span><span data-en="Productivity">Produtividade</span><span data-en="Independent professionals">Autônomos</span></div><a class="app-cta" href="/orcafacil_site/"><span data-en="Explore OrçaFácil">Conhecer OrçaFácil</span><span aria-hidden="true">→</span></a></div></article>
+<article class="app-card" id="feiraesperta"><div class="app-media app-media-feiraesperta"><img src="/feiraesperta/feira_logo.png" alt="FeiraEsperta" loading="lazy" decoding="async"></div><div class="app-content"><span class="app-status" data-en="In development">Em desenvolvimento</span><h3>FeiraEsperta</h3><p class="app-description" data-en="Plan your shopping, track prices and organize your list more easily. A smarter way to manage everyday expenses.">Planeje suas compras, acompanhe preços e organize sua lista com mais praticidade. Uma maneira mais inteligente de cuidar das despesas do dia a dia.</p><div class="app-tags"><span data-en="Shopping">Compras</span><span data-en="Savings">Economia</span><span data-en="Planning">Planejamento</span></div><a class="app-cta" href="/feiraesperta/"><span data-en="Explore FeiraEsperta">Conhecer FeiraEsperta</span><span aria-hidden="true">→</span></a></div></article>
+<article class="app-card" id="baratao"><div class="app-media app-media-baratao"><img src="baratao-card.svg" alt="Baratão da Internet" loading="lazy" decoding="async" width="320" height="112"></div><div class="app-content"><span class="app-status" data-en="Pre-launch">Pré-lançamento</span><h3>Baratão da Internet</h3><p class="app-description" data-en="Amazing, useful and surprising finds! A curated discovery portal designed to uncover distinctive products, compare opportunities and save time when shopping online.">Achados irados, úteis e surpreendentes! Um portal de curadoria pensado para descobrir produtos diferenciados, comparar oportunidades e economizar tempo na hora de comprar online.</p><div class="app-tags"><span data-en="Discoveries">Achados</span><span data-en="Deals">Ofertas</span><span data-en="Marketplaces">Marketplaces</span></div><a class="app-cta" href="https://barataodainternet.com.br/" target="_blank" rel="noopener noreferrer"><span data-en="Visit Baratão">Visitar o Baratão</span><span aria-hidden="true">↗</span></a></div></article>
+<article class="app-card" id="pontele"><div class="app-media app-media-pontele"><img src="pontele-card.svg" alt="Pontelê — Ateliê &amp; Costura" loading="lazy" decoding="async" width="160" height="119"></div><div class="app-content"><span class="app-status" data-en="In development">Em desenvolvimento</span><h3>Pontelê — Ateliê &amp; Costura</h3><p class="app-description" data-en="Pontelê simplifies daily work for seamstresses and small ateliers. Organize clients, orders, payments and delivery deadlines, with financial management, service history and convenient communication via WhatsApp.">O Pontelê facilita a rotina de costureiras e pequenos ateliês. Organize clientes, pedidos, pagamentos e prazos de entrega, com controle financeiro, histórico de atendimentos e comunicação prática pelo WhatsApp.</p><div class="app-tags"><span data-en="Atelier">Ateliê</span><span data-en="Orders">Pedidos</span><span data-en="Financial management">Controle financeiro</span></div><div class="app-contact-actions"><a class="app-cta whatsapp-cta" href="https://wa.me/5585985844384?text=Ol%C3%A1!%20Conheci%20o%20Pontel%C3%AA%20pelo%20site%20da%20Precabura%20Labs%20e%20gostaria%20de%20saber%20mais." data-href-en="https://wa.me/5585985844384?text=Hello!%20I%20discovered%20Pontel%C3%AA%20on%20the%20Precabura%20Labs%20website%20and%20would%20like%20to%20learn%20more." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.7 7.4L3 20.5l1.3-4.7A8.5 8.5 0 1 1 20.5 11.8Z"/><path d="m9 8-1.4 1.4c0 2.6 3.4 6 6 6L15 14l-2.2-1.4-.9.8a6 6 0 0 1-2.3-2.3l.8-.9L9 8Z"/></svg><span data-en="Ask on WhatsApp">Saiba mais pelo WhatsApp</span><span aria-hidden="true">↗</span></a><a class="email-alternative" href="mailto:precaburalabs@gmail.com?subject=Pontel%C3%AA%20-%20Informa%C3%A7%C3%B5es" data-en="Or contact us by email">Ou entre em contato por e-mail</a></div></div></article></div></div></section>
+<section class="area" id="excel"><div class="container"><div class="section-label" data-en="Precabura Management">Precabura Gestão</div><h2 class="section-title" data-en="Beyond spreadsheets.">Muito além de planilhas.</h2><p class="section-text" data-en="Professional Excel tools focused on management, simplicity and an app-like experience.">Ferramentas profissionais em Excel com foco em gestão, simplicidade e experiência de aplicativo.</p><div class="items"><article class="item escolar" id="escolar360"><div class="product-illustration escolar"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15V7a2 2 0 0 1 2-2h10l5 5 1 5v3h-3M6 18H3v-3M10 18h4M15 5v6h6"/><circle cx="8" cy="18" r="2"/><circle cx="16" cy="18" r="2"/><path d="M6 8h6v4H6z"/></svg></div><div><span class="status purchase-status" data-en="Available for purchase">Disponível para compra</span><h3>Escolar360 Premium</h3><p data-en="School transport management: your van, your business, everything under control.">Gestão de transporte escolar: sua van, seu negócio, tudo sob controle.</p><div class="product-tags"><span data-en="School transport management">Gestão de transporte escolar</span><span data-en="Microsoft Excel">Microsoft Excel</span><span data-en="App-like experience">Experiência de aplicativo</span></div><a class="product-link purchase-link" href="/escolar360/"><span data-en="Discover Escolar360 Premium">Conhecer Escolar360 Premium</span> <span aria-hidden="true">→</span></a><p class="checkout-note" data-en="See features, requirements and purchase options.">Conheça os recursos, requisitos e opções de compra.</p><a class="product-link" href="https://pay.hotmart.com/N109223075J" target="_blank" rel="noopener noreferrer"><span data-en="Buy directly on Hotmart">Comprar diretamente na Hotmart</span> <span aria-hidden="true">↗</span></a></div></article></div></div></section>
+<section class="area" id="automacoes"><div class="container"><div class="section-label">Precabura Automation</div><h2 class="section-title" data-en="Turning data into possibilities.">Transformamos dados em possibilidades.</h2><p class="section-text" data-en="We develop automation and data intelligence tools for Brazilian and international applications.">Desenvolvemos automações e ferramentas de inteligência de dados para aplicações nacionais e internacionais.</p><div class="items"><article class="item actor"><div class="product-illustration actor"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12h4.5V5h4.5M12 12v7h4.5"/></svg></div><div><span class="status" data-en="In development">Em desenvolvimento</span><h3>Apify Actors</h3><p data-en="Tools for automated data extraction, organization and analysis.">Ferramentas para extração, organização e análise automatizada de informações.</p><div class="product-tags"><span data-en="Data extraction">Extração de dados</span><span data-en="Analysis">Análise</span><span data-en="Automation">Automação</span></div><div class="inquiry-actions"><a class="product-link whatsapp-cta" href="https://wa.me/5585985844384?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20de%20automa%C3%A7%C3%A3o%20da%20Precabura%20Labs." data-href-en="https://wa.me/5585985844384?text=Hello!%20I%20would%20like%20to%20learn%20more%20about%20Precabura%20Labs%20automation%20solutions." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.7 7.4L3 20.5l1.3-4.7A8.5 8.5 0 1 1 20.5 11.8Z"/><path d="m9 8-1.4 1.4c0 2.6 3.4 6 6 6L15 14l-2.2-1.4-.9.8a6 6 0 0 1-2.3-2.3l.8-.9L9 8Z"/></svg><span data-en="Discuss automation on WhatsApp">Fale sobre automação pelo WhatsApp</span><span aria-hidden="true">↗</span></a><a class="email-alternative" href="mailto:precaburalabs@gmail.com?subject=Precabura%20Automation%20%E2%80%94%20informa%C3%A7%C3%B5es%20%2F%20information" data-en="Or contact us by email">Ou entre em contato por e-mail</a></div></div></article></div></div></section>
+<section class="games" id="games"><div class="container game-grid"><div><div class="section-label">Precabura Games</div><span class="game-status" data-en="IN DEVELOPMENT">EM DESENVOLVIMENTO</span><p class="game-platform-note" data-en="Coming soon on Roblox">Em breve no Roblox</p><h2 class="section-title">K-Pop Soul Rescue</h2><p class="section-text" data-en="A world of music, adventure and soul rescue. Explore, rescue fans and upgrade your own show.">Um universo de música, aventura e resgate de almas. Explore, resgate fãs e evolua seu próprio show.</p><div class="game-features"><span data-en="Soul rescue">Resgate de almas</span><span data-en="Show progression">Evolução do show</span><span data-en="Fan collection">Coleção de fãs</span></div><p class="section-text" data-en="Project in development. Gameplay preview will be available after validation.">Projeto em desenvolvimento. Prévia de gameplay será disponibilizada após validação.</p></div><figure class="game-poster"><div class="game-art"><div class="game-orbit" aria-hidden="true"><i></i><i></i><i></i></div><div class="game-wordmark"><span class="game-studio">PRECABURA GAMES</span><strong>K-POP<br>SOUL RESCUE</strong></div><p data-en="Concept presentation · not a gameplay screenshot">Apresentação conceitual · não é captura do jogo</p></div><figcaption data-en="Original graphic presentation. Actual gameplay footage will be added after validation.">Apresentação gráfica do projeto. Imagens reais do jogo serão incluídas após validação.</figcaption></figure></div><div class="container game-details"><div class="game-details-head"><h3 data-en="Discover the game concept">Conheça a proposta do jogo</h3><p data-en="Preview of planned mechanics, subject to change during development.">Prévia das mecânicas planejadas, sujeitas a mudanças durante o desenvolvimento.</p></div><div class="game-steps"><article><span class="game-step-number">01</span><h4 data-en="Explore">Explore</h4><p data-en="Venture through areas of the game world.">Aventure-se por áreas do universo do jogo.</p></article><article><span class="game-step-number">02</span><h4 data-en="Rescue">Resgate</h4><p data-en="Rescue souls and bring them to safety.">Resgate almas e leve-as para um local seguro.</p></article><article><span class="game-step-number">03</span><h4 data-en="Release">Liberte</h4><p data-en="Turn your rescues into new possibilities for your show.">Transforme o resgate em novas possibilidades para seu show.</p></article><article><span class="game-step-number">04</span><h4 data-en="Progress">Evolua</h4><p data-en="Gather fans and develop your own show.">Reúna fãs e desenvolva seu próprio show.</p></article></div><div class="media-pending"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4z"/></svg><div><strong data-en="Gameplay trailer and screenshots">Trailer e imagens de gameplay</strong><p data-en="In preparation. Actual game footage will be added after validation.">Em preparação. A mídia real será incluída após validação.</p></div></div></div></section>
+<section class="platforms" id="plataformas"><div class="container"><div class="section-label" data-en="Technology ecosystem">Ecossistema tecnológico</div><h2 class="section-title" data-en="Where we build.">Onde construímos.</h2><p class="section-text" data-en="Platforms and tools that support our independent digital products.">Plataformas e ferramentas que sustentam nossos produtos digitais independentes.</p><div class="platform-grid"><a class="platform" href="https://www.microsoft.com/microsoft-365/excel"><span class="platform-brand"><span class="platform-icon excel"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></span><span>Microsoft Excel</span></span><small data-en="Spreadsheets and management tools">Planilhas e ferramentas de gestão</small></a><a class="platform" href="https://apify.com/"><span class="platform-brand"><img src="https://apify.com/img/brand/apify-logo.svg?download=1" width="105" height="36" alt="Apify" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Apify</span></span><small data-en="Automation and data extraction">Automação e extração de dados</small></a><a class="platform" href="#games"><span class="platform-brand"><span class="platform-icon games"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10c2 0 3.2 1.4 3.8 4l1 4.5c.6 3-2.3 4.5-4.2 2.5l-2.4-2.5H8.8L6.4 18C4.5 20 1.6 18.5 2.2 15.5L3.2 11C3.8 8.4 5 7 7 7Z"/><path d="M6 11v4m-2-2h4m8-1h.01m3 2h.01"/></svg></span><span>Roblox</span></span><small data-en="Game development platform · coming soon">Plataforma de jogos · em breve</small></a><a class="platform" href="https://www.cloudflare.com/"><span class="platform-brand"><span class="platform-icon cloud"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18a4 4 0 1 1 .7-7.9A6 6 0 0 1 18 10a4 4 0 1 1 0 8Z"/></svg></span><span>Cloudflare</span></span><small data-en="Web infrastructure">Infraestrutura web</small></a><a class="platform" href="https://github.com/precaburalabs"><span class="platform-brand"><span class="platform-icon code"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></svg></span><span>GitHub</span></span><small data-en="Development and version control">Desenvolvimento e versionamento</small></a><a class="platform" href="https://flutter.dev/"><span class="platform-brand"><span class="platform-icon mobile"><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 18h4"/></svg></span><span>Flutter</span></span><small data-en="App development">Desenvolvimento de aplicativos</small></a></div><p class="note" data-en="Third-party brands identify platforms we use and do not imply partnership or official endorsement.">Marcas de terceiros identificam plataformas utilizadas; não implicam parceria ou endosso oficial.</p><p class="note brand-attribution" data-en="Microsoft and Excel are trademarks of the Microsoft group of companies. Other marks belong to their respective owners.">Microsoft e Excel são marcas do grupo de empresas Microsoft. As demais marcas pertencem a seus respectivos titulares.</p></div></section>
+<section id="sobre"><div class="container about-grid"><div><div class="section-label">Precabura Labs</div><h2 class="section-title" data-en="Technology built to solve.">Tecnologia criada para resolver.</h2><p class="section-text" data-en="Born in Fortaleza, Ceará, we turn everyday challenges into practical solutions through reasoning, technology and attention to people.">Nascemos em Fortaleza, Ceará, com o propósito de transformar desafios cotidianos em soluções práticas, combinando raciocínio, tecnologia e atenção às pessoas.</p></div><div class="concept"><h3 data-en="Complexity behind the scenes. Simplicity up front.">Complexidade por trás. Simplicidade na frente.</h3><p data-en="Understand the problem, choose the technology and build the best possible solution.">Entender o problema, escolher a tecnologia e construir a melhor solução possível.</p></div></div></section>
+<section class="contact" id="contato"><div class="container"><div class="section-label" data-en="Contact">Contato</div><h2 class="section-title" data-en="Ready for the next challenge?">Vamos transformar o próximo desafio?</h2><p class="section-text" data-en="Get in touch with Precabura Labs.">Entre em contato com a Precabura Labs.</p><div class="official-contact"><a class="whatsapp-cta" href="https://wa.me/5585985844384?text=Ol%C3%A1!%20Conheci%20a%20Precabura%20Labs%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." data-href-en="https://wa.me/5585985844384?text=Hello!%20I%20discovered%20Precabura%20Labs%20through%20your%20website%20and%20would%20like%20more%20information." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.7 7.4L3 20.5l1.3-4.7A8.5 8.5 0 1 1 20.5 11.8Z"/><path d="m9 8-1.4 1.4c0 2.6 3.4 6 6 6L15 14l-2.2-1.4-.9.8a6 6 0 0 1-2.3-2.3l.8-.9L9 8Z"/></svg><span data-en="Contact us on WhatsApp">Fale conosco pelo WhatsApp</span><span aria-hidden="true">↗</span></a><a class="contact-email" href="mailto:precaburalabs@gmail.com">precaburalabs@gmail.com</a><p class="contact-number">+55 (85) 98584-4384</p></div><div class="contact-paths"><a href="#produtos" data-en="Discover apps">Conheça os apps</a><a href="#excel" data-en="Explore management tools">Explore as ferramentas de gestão</a><a href="#automacoes" data-en="Explore automation">Explore automações</a><a href="#games" data-en="Discover our games">Conheça nossos jogos</a></div></div></section></main>
+<footer><div class="container"><div class="footer-grid"><img src="precabura-labs-logo-branco-monocromatico.png" alt="Precabura Labs"><div class="footer-links"><a href="#excel" data-en="Precabura Management">Precabura Gestão</a><a href="#automacoes">Precabura Automation</a><a href="#games">Precabura Games</a><a href="/orcafacil_site/">OrçaFácil</a><a href="/feiraesperta/">FeiraEsperta</a><a href="#baratao">Baratão da Internet</a><a href="#pontele">Pontelê</a><a href="#escolar360">Escolar360</a><a href="/privacidade/"><span data-en="Privacy Policy">Política de Privacidade</span></a><a href="/termos/"><span data-en="Terms of Use">Termos de Uso</span></a></div></div><div class="footer-bottom"><span data-en="© 2026 Precabura Labs. All rights reserved.">© 2026 Precabura Labs. Todos os direitos reservados.</span><span>Fortaleza · Ceará · Brasil</span></div></div></footer>
+<script>
+(()=>{const nodes=[...document.querySelectorAll("[data-en]")];const original=nodes.map(n=>n.textContent);const localizedLinks=[...document.querySelectorAll("[data-href-en]")];const originalLinks=localizedLinks.map(n=>n.getAttribute("href"));const buttons=[...document.querySelectorAll("[data-lang]")];function apply(lang){const english=lang==="en";nodes.forEach((n,i)=>n.textContent=english?n.dataset.en:original[i]);document.documentElement.lang=english?"en":"pt-BR";localizedLinks.forEach((n,i)=>n.setAttribute("href",english?n.dataset.hrefEn:originalLinks[i]));document.querySelectorAll("[data-alt-en]").forEach(n=>{n.alt=english?n.dataset.altEn:"K-Pop Soul Rescue — arte conceitual das personagens e do universo do jogo"});document.title=english?"Precabura Labs | Every challenge, a new solution.":"Precabura Labs | Cada desafio, uma nova solução.";document.querySelector("nav").setAttribute("aria-label",english?"Main navigation":"Navegação principal");buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));try{localStorage.setItem("precabura-language",lang)}catch{}}buttons.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.lang)));let lang="pt";try{if(localStorage.getItem("precabura-language")==="en")lang="en"}catch{}apply(lang)})();
+</script></body></html>
+<!-- Site 2.0.0 — Release institucional, 28/12/2026 (Fortaleza). -->
